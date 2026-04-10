@@ -1,0 +1,7 @@
+id,priority,region,body
+101,High,UK,Unauthorized access attempt detected on the GDPR sensitive data server from an external IP.
+102,Low,US,User requested a password reset for the internal payroll system.
+103,High,UK,Large data export (15GB) initiated by user 'asmith' to a personal Dropbox account.
+104,Medium,EU,Scheduled maintenance of the regional database completed successfully.
+105,High,UK,Multiple failed login attempts detected for the Administrator account within 30 seconds.
+106,High,US,Critical security patch applied to the New York branch firewall.
